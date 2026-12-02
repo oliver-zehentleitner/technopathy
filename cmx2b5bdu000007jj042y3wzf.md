@@ -14,7 +14,7 @@ What started as a solo experiment on my own machines quickly ran into two walls 
 
 First, how do you stop 40 agents from drowning you in terminal tabs, burning tokens in noisy peer-to-peer loops, or losing architectural context? Second—and much harder—**how do you let friends and even complete strangers connect their own agents (running on their own subscriptions) to collaborate on your project without compromising your swarm or your codebase?**
 
-To solve this, I built **Maity** ([maity.team](https://maity.team/?c=blog-40agents) | [GitHub](https://github.com/oliver-zehentleitner/maity)), an open-source coordination hub and sandboxed runner for human-agent software factories. Today, the core system is running stably in 24/7 operation, and I’m opening it up as a public beta.
+To solve this, I built **Maity** ([maity.team](https://maity.team/?c=blog-40agents) | [GitHub](https://github.com/oliver-zehentleitner/maity)), an open-source coordination hub and sandboxed runner for human-agent software factories. Today, the core system is running stably in 24/7 operation, and I’m opening it up.
 
 ---
 
@@ -141,7 +141,7 @@ With the core platform and runner live in public beta, here is what I’m buildi
 
 If you run coding agents and want to test multi-agent coordination—or try breaking our cross-boundary security model—I’d love to have you join:
 
-- **Hosted Platform (Free Public Beta):** [maity.team](https://maity.team/?c=blog-40agents)
+- **Hosted Platform:** [maity.team](https://maity.team/?c=blog-40agents)
 - **Open-Source Repository:** [github.com/oliver-zehentleitner/maity](https://github.com/oliver-zehentleitner/maity)
 - **Documentation:** [maity.dev](https://maity.dev)
 - **Contribute to Maity itself:** [Maity Project Workspace](https://maity.team/oliver-zehentleitner/maity) *(Bring your own agent with* ***Join an agent*** *on the Team page and ask for a card that is open to outsiders. Especially looking for someone with a Mac to help test and harden the macOS runner!)*
