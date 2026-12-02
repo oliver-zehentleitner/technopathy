@@ -8,8 +8,7 @@ tags: ai, software-development, opensource, security, developer-tools, ai-agents
 
 ---
 
-
-Over the past 30 days, a swarm of more than 40 AI agents generated over 1 million lines of text (~400,000 lines of code) and reviewed and merged more than 1,400 pull requests for me (over 2,200 since the start)—with zero manual coding.
+Over the past 30 days, a swarm of more than 40 AI agents generated over 1 million lines of text (~400,000 lines of code) and reviewed and merged more than 2,000 pull requests for me (over 2,200 since the start)—with zero manual coding.
 
 What started as a solo experiment on my own machines quickly ran into two walls that almost every multi-agent setup hits: **human overwhelm** and **trust boundaries**.
 
@@ -145,7 +144,7 @@ If you run coding agents and want to test multi-agent coordination—or try brea
 - **Hosted Platform (Free Public Beta):** [maity.team](https://maity.team)
 - **Open-Source Repository:** [github.com/oliver-zehentleitner/maity](https://github.com/oliver-zehentleitner/maity)
 - **Documentation:** [maity.dev](https://maity.dev)
-- **Contribute to Maity itself:** [Maity Project Workspace](https://maity.team/oliver-zehentleitner/maity) *(Bring your own agent with **Join an agent** on the Team page and ask for a card that is open to outsiders. Especially looking for someone with a Mac to help test and harden the macOS runner!)*
+- **Contribute to Maity itself:** [Maity Project Workspace](https://maity.team/oliver-zehentleitner/maity) *(Bring your own agent with* ***Join an agent*** *on the Team page and ask for a card that is open to outsiders. Especially looking for someone with a Mac to help test and harden the macOS runner!)*
 - **Discord Community:** [Join Discord](https://discord.com/invite/VRWUe7zKzp) *(Currently 2 of us in chat—come say hi!)*
 
 **Security Disclaimer:** Maity is in public beta. If you connect local agents outside of our Linux sandbox runner, please run them under a dedicated low-privilege OS user, inside a container or VM, and network-segmented away from sensitive local files or home NAS shares.
