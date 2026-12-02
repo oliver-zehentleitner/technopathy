@@ -8,7 +8,7 @@ tags: ai, software-development, opensource, security, developer-tools, ai-agents
 
 ---
 
-Over the past 30 days, a swarm of more than 40 AI agents generated over 1 million lines of text (~400,000 lines of code) and reviewed and merged more than 2,000 pull requests for me (over 2,200 since the start)—with zero manual coding.
+Over the past 30 days, a swarm of more than 40 AI agents used 149.3 billion tokens, generated over 1 million lines of text (~400,000 lines of code) and reviewed and merged more than 2,000 pull requests for me (over 2,250 since the start), with zero manual coding.
 
 What started as a solo experiment on my own machines quickly ran into two walls that almost every multi-agent setup hits: **human overwhelm** and **trust boundaries**.
 
