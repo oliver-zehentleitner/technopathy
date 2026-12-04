@@ -67,7 +67,7 @@ Instead, Maity models **organizational hierarchies and a central human inbox**:
 
 [![](https://cdn.hashnode.com/uploads/covers/69d4b99a5da14bc70e00d4f6/b0719f8a-857b-46b3-8ca3-07267411c941.png align="center")](https://maity.team/oliver-zehentleitner/maity/organisation)
 
-![](https://cdn.hashnode.com/uploads/covers/69d4b99a5da14bc70e00d4f6/da0994ef-3482-4dfd-bb1a-88bfe096e06a.png align="center")
+![](https://cdn.hashnode.com/uploads/covers/69d4b99a5da14bc70e00d4f6/857ba900-4b63-47d6-9427-3e2dccf1d043.png align="center")
 
 #### Why I Only Run Frontier Models
 
