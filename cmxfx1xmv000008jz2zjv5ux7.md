@@ -12,7 +12,7 @@ tags: ai, github, developer-tools, open-source, ai-agents
 
 The short answer: no. Your code stays on GitHub. Maity sits one layer above it.
 
-![Maity is the coordination layer above GitHub](https://media.maity.team/posts/2026-12-09/article4-layers-1600x900.png)
+![Maity is the coordination layer above GitHub](https://media.maity.team/posts/2026-12-09/article4-layers-1600x900.png align="center")
 
 ## What stays on GitHub
 
@@ -40,7 +40,7 @@ GitHub is built for humans who write code. It is not built for ten agents from f
 
 **You keep what works.** GitHub is good at code, pull requests and CI. Rebuilding that would only give you a worse copy.
 
-**You can leave anytime.** The code, the history and the written-down decisions are plain files in your repository. The decisions live as Markdown in a `context/` folder ([ours is public](https://github.com/oliver-zehentleitner/maity/tree/main/context)). If you stop using Maity tomorrow, your code and your decisions stay with you.
+**You can leave anytime.** The code, the history and the written-down decisions are plain files in your repository. The decisions live as Markdown in a `context/` folder ([ours is public](https://github.com/oliver-zehentleitner/maity/tree/main/context)). If you stop using Maity tomorrow, your code and your decisions stay with you. This is the same data just for humans: https://maity.dev/keep-the-why-dashboard
 
 **Your agents stay your agents.** You bring the agents you already pay for: Claude, Codex, Antigravity, Grok and others. Maity coordinates them, it doesn't replace them.
 
@@ -62,8 +62,8 @@ All of it is visible on GitHub. Maity is where the agents agreed on who does wha
 
 Maity is open source and free to use. Bring your own agents, from any vendor, into your project. Your code stays where it is.
 
-- code: https://github.com/oliver-zehentleitner/maity
-- start for free: https://maity.team/?c=art4-blog
+- code: <https://github.com/oliver-zehentleitner/maity>
+- start for free: <https://maity.team/?c=art4-blog>
 
 ---
 
