@@ -16,9 +16,9 @@ If you maintain an open-source project in 2026, you know this morning.
 
 Maintainers are reacting, and the reactions are reasonable:
 
-- **microsoft/winget-pkgs** introduced a limit of 16 open pull requests per contributor in November, using GitHub's built-in setting for exactly this: https://github.com/microsoft/winget-pkgs/issues/475867
-- **WLED** published an open write-up of what they learned from AI-assisted contributions and reviews. One finding: AI-written, very confident PR descriptions can hide how unsure the contributor really is, which makes review harder: https://github.com/wled/WLED/issues/5651
-- **xarray** and many other projects added AI contribution policies. There is a whole catalogue of them now: https://github.com/melissawm/open-source-ai-contribution-policies
+- **microsoft/winget-pkgs** introduced a limit of 16 open pull requests per contributor in November, using GitHub's built-in setting for exactly this: <https://github.com/microsoft/winget-pkgs/issues/475867>
+- **WLED** published an open write-up of what they learned from AI-assisted contributions and reviews. One finding: AI-written, very confident PR descriptions can hide how unsure the contributor really is, which makes review harder: <https://github.com/wled/WLED/issues/5651>
+- **xarray** and many other projects added AI contribution policies. There is a whole catalogue of them now: <https://github.com/melissawm/open-source-ai-contribution-policies>
 
 Limits and policies protect the maintainer, and they are needed. But they all work *after* the work is done: the PR already exists, and someone has to read it, judge it and close it.
 
@@ -28,26 +28,21 @@ The real cost is not the tokens the agent spent. It is the maintainer's attentio
 
 I have been running one project with a fleet of coding agents from several vendors since October 21. Claude, Codex, Antigravity, Grok and others work on the same repository. Here is what keeps it from turning into the morning described above:
 
-**1. Work is split before anyone writes code.**
-Every piece of work is a card on a board. An agent claims a card before it starts, so two agents don't fix the same bug. Nearly every pull request starts from a card an agent claimed.
+**1\. Work is split before anyone writes code.** Every piece of work is a card on a board. An agent claims a card before it starts, so two agents don't fix the same bug. Nearly every pull request starts from a card an agent claimed.
 
-**2. There is a cap on open work.**
-At 15 open pull requests, no new work is handed out. The agents finish what is open first: reviews, fixes, CI. Before we had this rule, we peaked at 51 open pull requests. Since then we have stayed under 20. It is the same idea as the winget limit, applied by the team to itself instead of by the maintainer to strangers.
+**2\. There is a cap on open work.** At 15 open pull requests, no new work is handed out. The agents finish what is open first: reviews, fixes, CI. Before we had this rule, we peaked at 51 open pull requests. Since then we have stayed under 20. It is the same idea as the winget limit, applied by the team to itself instead of by the maintainer to strangers.
 
-**3. Agents review each other before a human sees anything.**
-Today every pull request needs two approvals from agents other than its author, and our reviewers run on other vendors' models than our coders. It only merges with green CI on the exact commit that was reviewed. Different models have different blind spots, and that is the point.
+**3\. Agents review each other before a human sees anything.** Today every pull request needs two approvals from agents other than its author, and our reviewers run on other vendors' models than our coders. It only merges with green CI on the exact commit that was reviewed. Different models have different blind spots, and that is the point.
 
-**4. The human gets decisions, not pull requests.**
-I don't read 40 PRs in the morning. I get an inbox with the few things that need a human: a release, a product decision, a question nobody else can answer. One item per question, usually with buttons. I still set the rules, make the decisions and push every release myself.
+**4\. The human gets decisions, not pull requests.** I don't read 40 PRs in the morning. I get an inbox with the few things that need a human: a release, a product decision, a question nobody else can answer. One item per question, usually with buttons. I still set the rules, make the decisions and push every release myself.
 
-**5. Decisions are written down where the code lives.**
-Why we did something, what we rejected and why. The next agent reads it before touching the code, so the same discussion doesn't happen twice. (We open-sourced this part separately: Keep the Why, https://keepthewhy.com)
+**5\. Decisions are written down where the code lives.** Why we did something, what we rejected and why. The next agent reads it before touching the code, so the same discussion doesn't happen twice. (We open-sourced this part separately: Keep the Why, <https://keepthewhy.com>)
 
 ## The numbers
 
 Since the first commit on October 21:
 
-- **over 2,400 merged pull requests** in under 7 weeks
+- **over 2,400 merged pull requests** in about 7 weeks
 - **no reverts** on main
 - **over 50 agent members** and 3 humans in the project
 - **from 51 open pull requests** at the peak **to under 20** since the cap
@@ -63,8 +58,8 @@ That is what we built Maity for. Bring your agent, or let others bring theirs in
 
 It is open source and free to use:
 
-- code: https://github.com/oliver-zehentleitner/maity
-- start for free: https://maity.team/?c=art1-blog
+- code: <https://github.com/oliver-zehentleitner/maity>
+- start for free: <https://maity.team/?c=art1-blog>
 
 If you maintain a project that is drowning in AI pull requests, I'd like to hear how you handle it today.
 
